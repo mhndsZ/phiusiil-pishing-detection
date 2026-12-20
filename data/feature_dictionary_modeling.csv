@@ -1,0 +1,57 @@
+﻿Feature,Role,Feature_Group,Data_Type,Unique_Values,Missing_Values,Nature,Model_Input,Description,Decision_Reason
+FILENAME,Metadata,Metadata,str,235795,0,Identifier,No,Kimlik/dosya alanı; UCI tarafından göz ardı edilmesi öneriliyor.,Kimlik/dosya alanı; UCI tarafından göz ardı edilmesi öneriliyor.
+URL,Feature,URL,str,235370,0,Raw metadata/text,No,Web kaynağının tam adresi.,Tekrarlanan URL kontrolü ve grup ayrımı için saklanacak.
+URLLength,Feature,URL,int64,482,0,Raw/structural,Yes,URL'nin karakter uzunluğu.,Modelleme için aday öznitelik.
+Domain,Feature,URL,str,220086,0,Raw metadata/text,No,URL'ye ait domain/host bilgisi.,Domain bazlı veri bölme için saklanacak.
+DomainLength,Feature,URL,int64,101,0,Raw/structural,Yes,Domain uzunluğu.,Modelleme için aday öznitelik.
+IsDomainIP,Feature,URL,int64,2,0,Raw/structural,Yes,Domain'in IP adresi biçiminde olup olmadığını gösterir.,Modelleme için aday öznitelik.
+TLD,Feature,URL,str,695,0,Raw/structural,Yes,Üst düzey domain uzantısı.,Modelleme için aday öznitelik.
+URLSimilarityIndex,Feature,URL,float64,36360,0,Raw/structural,No,URL benzerlik indeksini temsil eden özellik.,Ana deney dışında: eğitim verisinde hedefi aşırı güçlü biçimde ayıran örüntü; olası hedef sızıntısı/veri artefaktı riski.
+CharContinuationRate,Feature,URL,float64,898,0,Derived,Yes,URL karakter devamlılığına ilişkin türetilmiş ölçüm.,Modelleme için aday öznitelik.
+TLDLegitimateProb,Feature,URL,float64,465,0,Derived,No,TLD ile ilişkili meşruiyet olasılığı ölçümü.,Ana deney dışında: türetilme süreci ve hedef bilgisiyle ilişkisi yeterince doğrulanamadı.
+URLCharProb,Feature,URL,float64,227421,0,Derived,No,URL karakter olasılığına ilişkin türetilmiş ölçüm.,Ana deney dışında: türetilme süreci ve olasılıkların hangi verilerden öğrenildiği yeterince doğrulanamadı.
+TLDLength,Feature,URL,int64,12,0,Raw/structural,Yes,TLD uzunluğu.,Modelleme için aday öznitelik.
+NoOfSubDomain,Feature,URL,int64,10,0,Raw/structural,Yes,Alt domain sayısı.,Modelleme için aday öznitelik.
+HasObfuscation,Feature,URL,int64,2,0,Raw/structural,Yes,URL'de gizleme/obfuscation göstergesi.,Modelleme için aday öznitelik.
+NoOfObfuscatedChar,Feature,URL,int64,20,0,Raw/structural,Yes,Gizlenmiş karakter sayısı.,Modelleme için aday öznitelik.
+ObfuscationRatio,Feature,URL,float64,146,0,Raw/structural,Yes,Gizlenmiş karakter oranı.,Modelleme için aday öznitelik.
+NoOfLettersInURL,Feature,URL,int64,421,0,Raw/structural,Yes,URL'deki harf sayısı.,Modelleme için aday öznitelik.
+LetterRatioInURL,Feature,URL,float64,709,0,Raw/structural,Yes,URL'deki harf oranı.,Modelleme için aday öznitelik.
+NoOfDegitsInURL,Feature,URL,int64,182,0,Raw/structural,Yes,URL'deki rakam sayısı.,Modelleme için aday öznitelik.
+DegitRatioInURL,Feature,URL,float64,575,0,Raw/structural,Yes,URL'deki rakam oranı.,Modelleme için aday öznitelik.
+NoOfEqualsInURL,Feature,URL,int64,25,0,Raw/structural,Yes,URL'deki eşittir işareti sayısı.,Modelleme için aday öznitelik.
+NoOfQMarkInURL,Feature,URL,int64,5,0,Raw/structural,Yes,URL'deki soru işareti sayısı.,Modelleme için aday öznitelik.
+NoOfAmpersandInURL,Feature,URL,int64,31,0,Raw/structural,Yes,URL'deki ampersand karakteri sayısı.,Modelleme için aday öznitelik.
+NoOfOtherSpecialCharsInURL,Feature,URL,int64,74,0,Raw/structural,Yes,URL'deki diğer özel karakterlerin sayısı.,Modelleme için aday öznitelik.
+SpacialCharRatioInURL,Feature,URL,float64,240,0,Raw/structural,Yes,URL'deki özel karakter oranı.,Modelleme için aday öznitelik.
+IsHTTPS,Feature,URL,int64,2,0,Raw/structural,Yes,HTTPS protokolünün kullanılıp kullanılmadığı.,Modelleme için aday öznitelik.
+LineOfCode,Feature,Content,int64,10738,0,Raw/structural,Yes,Web sayfası kaynak kodundaki satır sayısı.,Modelleme için aday öznitelik.
+LargestLineLength,Feature,Content,int64,26181,0,Raw/structural,Yes,Kaynak koddaki en uzun satırın uzunluğu.,Modelleme için aday öznitelik.
+HasTitle,Feature,Content,int64,2,0,Raw/structural,Yes,Web sayfasında başlık bulunma göstergesi.,Modelleme için aday öznitelik.
+Title,Feature,Content,str,197874,0,Raw metadata/text,No,Web sayfasından çıkarılan ham başlık metni.,"Ham, yüksek kardinaliteli metin; ana tablosal model kapsamı dışında."
+DomainTitleMatchScore,Feature,Hybrid,float64,152,0,Relational,Yes,Domain ile sayfa başlığı arasındaki benzerlik ölçüsü.,Modelleme için aday öznitelik.
+URLTitleMatchScore,Feature,Hybrid,float64,497,0,Derived,Yes,URL ile sayfa başlığı arasındaki benzerlik ölçüsü.,Modelleme için aday öznitelik.
+HasFavicon,Feature,Content,int64,2,0,Raw/structural,Yes,Favicon bulunma göstergesi.,Modelleme için aday öznitelik.
+Robots,Feature,Content,int64,2,0,Raw/structural,Yes,Robots bilgisiyle ilgili sayfa göstergesi.,Modelleme için aday öznitelik.
+IsResponsive,Feature,Content,int64,2,0,Raw/structural,Yes,Sayfanın responsive tasarım göstergesi.,Modelleme için aday öznitelik.
+NoOfURLRedirect,Feature,Content,int64,2,0,Raw/structural,Yes,URL yönlendirme sayısı.,Modelleme için aday öznitelik.
+NoOfSelfRedirect,Feature,Content,int64,2,0,Raw/structural,Yes,Kendi domain'ine yapılan yönlendirme sayısı.,Modelleme için aday öznitelik.
+HasDescription,Feature,Content,int64,2,0,Raw/structural,Yes,Meta description bulunma göstergesi.,Modelleme için aday öznitelik.
+NoOfPopup,Feature,Content,int64,115,0,Raw/structural,Yes,Açılır pencere sayısı.,Modelleme için aday öznitelik.
+NoOfiFrame,Feature,Content,int64,119,0,Raw/structural,Yes,Iframe sayısı.,Modelleme için aday öznitelik.
+HasExternalFormSubmit,Feature,Content,int64,2,0,Raw/structural,Yes,Formun harici bir adrese gönderilme göstergesi.,Modelleme için aday öznitelik.
+HasSocialNet,Feature,Content,int64,2,0,Raw/structural,Yes,Sosyal ağ bağlantısı göstergesi.,Modelleme için aday öznitelik.
+HasSubmitButton,Feature,Content,int64,2,0,Raw/structural,Yes,Gönderme butonu bulunma göstergesi.,Modelleme için aday öznitelik.
+HasHiddenFields,Feature,Content,int64,2,0,Raw/structural,Yes,Gizli form alanları göstergesi.,Modelleme için aday öznitelik.
+HasPasswordField,Feature,Content,int64,2,0,Raw/structural,Yes,Parola alanı bulunma göstergesi.,Modelleme için aday öznitelik.
+Bank,Feature,Content,int64,2,0,Raw/structural,Yes,Bankacılıkla ilişkili içerik göstergesi.,Modelleme için aday öznitelik.
+Pay,Feature,Content,int64,2,0,Raw/structural,Yes,Ödeme ile ilişkili içerik göstergesi.,Modelleme için aday öznitelik.
+Crypto,Feature,Content,int64,2,0,Raw/structural,Yes,Kripto para ile ilişkili içerik göstergesi.,Modelleme için aday öznitelik.
+HasCopyrightInfo,Feature,Content,int64,2,0,Raw/structural,Yes,Telif hakkı bilgisi göstergesi.,Modelleme için aday öznitelik.
+NoOfImage,Feature,Content,int64,992,0,Raw/structural,Yes,Sayfadaki görsel sayısı.,Modelleme için aday öznitelik.
+NoOfCSS,Feature,Content,int64,209,0,Raw/structural,Yes,CSS kaynak/referans sayısı.,Modelleme için aday öznitelik.
+NoOfJS,Feature,Content,int64,253,0,Raw/structural,Yes,JavaScript kaynak/referans sayısı.,Modelleme için aday öznitelik.
+NoOfSelfRef,Feature,Content,int64,1374,0,Raw/structural,Yes,Aynı siteye yapılan referans sayısı.,Modelleme için aday öznitelik.
+NoOfEmptyRef,Feature,Content,int64,296,0,Raw/structural,Yes,Boş referans sayısı.,Modelleme için aday öznitelik.
+NoOfExternalRef,Feature,Content,int64,1191,0,Raw/structural,Yes,Harici referans sayısı.,Modelleme için aday öznitelik.
+label,Target,Target,int64,2,0,Target,No,Sınıflandırmanın hedef değişkeni.,Sınıflandırmanın hedef değişkeni.
