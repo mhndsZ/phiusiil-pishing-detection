@@ -1,0 +1,8 @@
+- Dört model: Logistic Regression, Random Forest, XGBoost, CatBoost.
+- Ana deney öznitelikleri: 48.
+- Çıkarılan sütunlar: URLSimilarityIndex, TLDLegitimateProb, URLCharProb.
+- URL ve domain bazlı iki ayrı değerlendirme protokolü.
+- Eğitim/doğrulama/test oranı: %70/%15/%15.
+- Test kümesi yalnızca nihai değerlendirme için kullanılacak.
+- Birincil metrik: PR-AUC; diğer metrikler: phishing Recall, Precision, F1 ve ROC-AUC.
+- Pozitif sınıf: Phishing (label=0).
