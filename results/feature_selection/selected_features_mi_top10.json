@@ -1,0 +1,18 @@
+{
+    "method": "Mutual Information",
+    "selected_k": 10,
+    "selected_features": [
+        "LineOfCode",
+        "NoOfExternalRef",
+        "NoOfImage",
+        "LargestLineLength",
+        "NoOfSelfRef",
+        "NoOfJS",
+        "NoOfCSS",
+        "HasSocialNet",
+        "LetterRatioInURL",
+        "HasCopyrightInfo"
+    ],
+    "h3_threshold": 0.01,
+    "h3_validation_supported": true
+}
